@@ -6,7 +6,7 @@ A URL shortener with click analytics, built with **FastAPI** and **SQLite**.
 Create short links (random or custom slugs, optional expiry), redirect, and see
 clicks per day, top referrers and device breakdown.
 
-**Live demo:** _add your deployed URL here_ · **API docs:** `/docs`
+**Live demo:** https://linkpulse-ygwj.onrender.com · **API docs:** https://linkpulse-ygwj.onrender.com/docs
 
 ## Quick start
 
