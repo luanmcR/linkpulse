@@ -1,6 +1,6 @@
 # LinkPulse
 
-[![CI](https://github.com/YOUR_USER/linkpulse/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USER/linkpulse/actions)
+[![CI](https://github.com/luanmcR/linkpulse/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR_USER/linkpulse/actions)
 
 A URL shortener with click analytics, built with **FastAPI** and **SQLite**.
 Create short links (random or custom slugs, optional expiry), redirect, and see
